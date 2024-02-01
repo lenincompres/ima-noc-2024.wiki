@@ -7,3 +7,4 @@
 * Your Name - [Assignment Title](https://github.com/nature-of-code/noc-syllabus-s24/wiki/url)
 * Anya - [Assignment 1] (https://zhuanya.notion.site/week-1-the-walker-noise-03a1194603e644ab8fb970e781eb9ae6?pvs=4)
 * Haley Muramatsu - [Assignemnt 1 - Particle Walker](https://extreme-paneer-390.notion.site/Module-00-Assignment-1-8722289e20b64f76b1f2a07679007ccd?pvs=4)
+* Leah Yu - [Assignemnt 1](https://incongruous-glider-de0.notion.site/Module-00-Assignment-1-cce765c0c53b4887a136caff384efd0c?pvs=4)
