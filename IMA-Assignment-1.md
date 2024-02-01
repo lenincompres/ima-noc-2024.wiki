@@ -5,3 +5,4 @@
 ## [Assignment Instructions](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module00-intro#assignment)
 ## Post your work
 * Your Name - [Assignment Title](https://github.com/nature-of-code/noc-syllabus-s24/wiki/url)
+* Anya - [Assignment 1] (https://zhuanya.notion.site/week-1-the-walker-noise-03a1194603e644ab8fb970e781eb9ae6?pvs=4)
