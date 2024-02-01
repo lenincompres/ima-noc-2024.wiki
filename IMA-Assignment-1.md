@@ -10,4 +10,4 @@
 * Leah Yu - [Assignemnt 1](https://incongruous-glider-de0.notion.site/Module-00-Assignment-1-cce765c0c53b4887a136caff384efd0c?pvs=4)
 * Ella Tang - [Assignment 1](https://www.notion.so/Ella-Tang-Assignment-1-9cce635aa0a143c88c466ec1c4942b4d?pvs=4)
 * Kyle - [Assigment 1](https://github.com/lenincompres/ima-noc-2024/wiki/Kyle_Perlin-Noise)
-* Sejal = [Assigment 1](https://github.com/lenincompres/ima-noc-2024/wiki/Sejal-Bandil-%E2%80%90-Week-1)
+* Sejal - [Assigment 1](https://github.com/lenincompres/ima-noc-2024/wiki/Sejal-Bandil-%E2%80%90-Week-1)
