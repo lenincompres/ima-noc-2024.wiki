@@ -15,6 +15,7 @@
 * Aaron - [Assigment 1](https://docs.google.com/document/d/1eawWlrlAmIxaeRTXCEY0-3Y3JavKP7NQOCwMRmqXlHA)
 * Vidhi - [Assigment 1](https://editor.p5js.org/vc2502/sketches/9ou19hCOw)
 * Angela - [Speedy fly](https://github.com/lenincompres/ima-noc-2024/wiki/Angela-Cha,-Speedy-Fly)
+* Sasha - [Assigment 1](https://github.com/lenincompres/ima-noc-2024/wiki/Sasha-Bonds-%E2%80%90-Assignment-%231)
 * Noelle - [Ice Breaking](https://github.com/nature-of-code/noc-syllabus-s24/wiki/Noelle_IceBreaking)
 * Micah - [Assigment 1](https://editor.p5js.org/mlp9927/sketches/RUXSYgxDw)
 * Lindsay - [Assigment 1](https://lindsayliu.notion.site/Chapter-0-Randomness-71982b2fcaf74152a5500c2f3c3ee7b8)
