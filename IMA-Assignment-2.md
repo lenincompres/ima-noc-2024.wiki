@@ -6,4 +6,4 @@
 
 * Leah Yu - [Flower mouse chaser](https://incongruous-glider-de0.notion.site/Module-01-Assignment-2-e7a6850e129946439b998f3e747900cd?pvs=4)
 * Ella Tang - [Assignment 2](https://www.notion.so/Ella-Tang-Assignment-2-f3023f67ba94410dba51621337297644?pvs=4)
-* Noelle Darts - [Snow] (https://docs.google.com/document/d/e/2PACX-1vT3kgA1qICK7jctwdUw4U9OKBEDjuAK-5uckN4kkPjxSZ1L4aguGXyQp9-gXX8K0DYWLsr8QUwv1WKi/pub)
+* Noelle Darts - [Snow](https://docs.google.com/document/d/e/2PACX-1vT3kgA1qICK7jctwdUw4U9OKBEDjuAK-5uckN4kkPjxSZ1L4aguGXyQp9-gXX8K0DYWLsr8QUwv1WKi/pub)
