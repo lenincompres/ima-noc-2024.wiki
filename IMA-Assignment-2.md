@@ -4,4 +4,4 @@
 ## Post your work
 (Please note this page is publicly viewable. You are welcome to post under a pseudonym and/or password protect your published assignment. Here is some [helpful information on privacy options for an NYU blog](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1). Finally, if you prefer not to post your assignment at all here, you may email the submission.)
 
-* Your Name - [Assignment Title](https://github.com/nature-of-code/noc-syllabus-s24/wiki/url)
+* Leah Yu - [Flower mouse chaser](https://incongruous-glider-de0.notion.site/Module-01-Assignment-2-e7a6850e129946439b998f3e747900cd?pvs=4)
