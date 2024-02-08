@@ -9,3 +9,4 @@
 * Noelle Darts - [Snow](https://docs.google.com/document/d/e/2PACX-1vT3kgA1qICK7jctwdUw4U9OKBEDjuAK-5uckN4kkPjxSZ1L4aguGXyQp9-gXX8K0DYWLsr8QUwv1WKi/pub)
 * Anya – [Assignment 2](https://www.notion.so/zhuanya/week-2-vectors-5e115b132235416a9e9826760bdfc666?pvs=4)
 * Haley - [Assignment 2](https://extreme-paneer-390.notion.site/Module-01-Assignment-2-cafd16a990ff4eb3a0664e43d4454729?pvs=4)
+* Angela - [Assignment 2](https://docs.google.com/document/d/1g72KOimJG57kqrmbcVJLdy-FRfDuN7UNM_1Gelt8Itg/edit?usp=sharing)
