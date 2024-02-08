@@ -10,3 +10,4 @@
 * Anya – [Assignment 2](https://www.notion.so/zhuanya/week-2-vectors-5e115b132235416a9e9826760bdfc666?pvs=4)
 * Haley - [Assignment 2](https://extreme-paneer-390.notion.site/Module-01-Assignment-2-cafd16a990ff4eb3a0664e43d4454729?pvs=4)
 * Angela - [Assignment 2](https://docs.google.com/document/d/1g72KOimJG57kqrmbcVJLdy-FRfDuN7UNM_1Gelt8Itg/edit?usp=sharing)
+* Sejal - [Assignment 2](https://docs.google.com/document/d/16GNxWJPi1rPdS4EtP4fZrk9xP1xbGTcp5kf0hefkdtc/edit?usp=sharing)
