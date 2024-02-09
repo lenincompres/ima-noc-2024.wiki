@@ -1,4 +1,4 @@
-1. Review [Module 01](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module01-vectors).
+1. Review [Module 02](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module02-forces).
 2. Post your link by Wednesday night, Feb 7
 ## [Assignment Instructions](https://github.com/nature-of-code/noc-syllabus-modules/tree/main/module01-vectors#assignment)
 ## Post your work
