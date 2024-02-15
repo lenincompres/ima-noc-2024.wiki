@@ -1,1 +1,1 @@
-[assignment 3](https://www.notion.so/kylero/03-Forces-c0e78fec8e5e460dafd11183ce4b8c8f?pvs=4)
+Kyle - [assignment 3](https://www.notion.so/kylero/03-Forces-c0e78fec8e5e460dafd11183ce4b8c8f?pvs=4)
