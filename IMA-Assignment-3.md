@@ -10,4 +10,5 @@
 * Haley - [Assignment 3](https://extreme-paneer-390.notion.site/Module-02-Assignment-3-5e967b3e7d654650adb4fbbee9203805?pvs=4)
 * Sejal - [Feed the Fish](https://docs.google.com/document/d/1wiIt_1uBXDFC7TEtP8zGQWkcJBaY285see-VESFJrAs/edit?usp=sharing)
 * Angela - [Black Hole](https://docs.google.com/document/d/1Luy-SRGza73DI_JlBQ_RzHPAGxA7fBf3tQKAvwGEm3c/edit?usp=sharing)
+* Kyle - [assignment 3](https://www.notion.so/kylero/03-Forces-c0e78fec8e5e460dafd11183ce4b8c8f?pvs=4)
 
