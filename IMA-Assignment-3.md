@@ -12,4 +12,5 @@
 * Angela - [Black Hole](https://docs.google.com/document/d/1Luy-SRGza73DI_JlBQ_RzHPAGxA7fBf3tQKAvwGEm3c/edit?usp=sharing)
 * Kyle - [assignment 3](https://www.notion.so/kylero/03-Forces-c0e78fec8e5e460dafd11183ce4b8c8f?pvs=4)
 * Ella - [Assignment 3](https://tremendous-brake-2f8.notion.site/Ella-Tang-Assignment-3-fc470231dca74e42a3713543ab911e2d)
+* Sasha - [Sasha Bonds Assignment #3](https://editor.p5js.org/contactsashabonds/sketches/iEWOGxrF8)
 
