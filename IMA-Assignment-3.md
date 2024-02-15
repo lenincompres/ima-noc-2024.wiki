@@ -14,4 +14,5 @@
 * Ella - [Assignment 3](https://tremendous-brake-2f8.notion.site/Ella-Tang-Assignment-3-fc470231dca74e42a3713543ab911e2d)
 * Sasha - [Sasha Bonds Assignment #3](https://editor.p5js.org/contactsashabonds/sketches/iEWOGxrF8)
 * Noelle - [Assignment 3](https://docs.google.com/document/d/e/2PACX-1vTFAztvC1rnep4jqNk4Hd9sUJ9-u5PJiF8YMtIZvtZrYfI825u0BqoMA98UT0RGZ9HuaB6l9VexdzJO/pub)
+* Lindsay - [Assignment 3](https://www.notion.so/lindsayliu/Chapter-2-Forces-8db80fe41dae409c9449becbc59c9e56)
 
