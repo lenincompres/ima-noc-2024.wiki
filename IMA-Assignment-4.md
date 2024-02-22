@@ -18,3 +18,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Leah Yu - [Ocean Waves](https://incongruous-glider-de0.notion.site/Module-03-Assignment-4-d0d540ed08f640d5aa2d23d5b8632bb0?pvs=4)
 * Kyle Ro - [time shift sin wave](https://www.notion.so/kylero/04-oscilation-16ad4b6904cf48c3ae2aeca890812625?pvs=4)
 * Angela Cha - [Spiral](https://docs.google.com/document/d/1-SFiXkWa0jl75GBgh6Ufbrk6gpPNnRaTaiUlgz-j5N0/edit?usp=sharing)
+* Ruihao - [Polar roses](https://docs.google.com/document/d/148f-tIFcq6JrOFWQEkaLbWfj3hRLMp9_KGYPQ252BJc/edit)
