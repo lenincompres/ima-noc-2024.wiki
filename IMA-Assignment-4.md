@@ -16,3 +16,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Anya - [Oscillation + Piano notes](https://zhuanya.notion.site/week-4-oscillating-motion-a7479a9919fd4e80a368fb405d02c7ce?pvs=4)
 * Sejal - [Feed the Fish](https://docs.google.com/document/d/1kCHUwIL0BtzsbsbtXmU21EEOmplUTFhCfgcXUdBEsx0/edit?usp=sharing)
 * Leah Yu - [Ocean Waves](https://incongruous-glider-de0.notion.site/Module-03-Assignment-4-d0d540ed08f640d5aa2d23d5b8632bb0?pvs=4)
+* Kyle Ro - [https://www.notion.so/kylero/04-oscilation-16ad4b6904cf48c3ae2aeca890812625?pvs=4](Time shift sin wave)
