@@ -16,7 +16,7 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Anya - [Oscillation + Piano notes](https://zhuanya.notion.site/week-4-oscillating-motion-a7479a9919fd4e80a368fb405d02c7ce?pvs=4)
 * Sejal - [Feed the Fish](https://docs.google.com/document/d/1kCHUwIL0BtzsbsbtXmU21EEOmplUTFhCfgcXUdBEsx0/edit?usp=sharing)
 * Leah Yu - [Ocean Waves](https://incongruous-glider-de0.notion.site/Module-03-Assignment-4-d0d540ed08f640d5aa2d23d5b8632bb0?pvs=4)
-* Kyle Ro - [time shift sin wave](https://www.notion.so/kylero/04-oscilation-16ad4b6904cf48c3ae2aeca890812625?pvs=4)
+* Kyle Ro - [time shift sin wave](https://kylero.notion.site/04-oscilation-16ad4b6904cf48c3ae2aeca890812625?pvs=4)
 * Angela Cha - [Spiral](https://docs.google.com/document/d/1-SFiXkWa0jl75GBgh6Ufbrk6gpPNnRaTaiUlgz-j5N0/edit?usp=sharing)
 * Ruihao - [Polar roses](https://docs.google.com/document/d/148f-tIFcq6JrOFWQEkaLbWfj3hRLMp9_KGYPQ252BJc/edit)
 * Vidhi - [Spinning Boy](https://docs.google.com/document/d/1r9MSJMS-DsTOWKwTtgHKRbDc-LB8lry-zt1g2AaajjA/edit?usp=sharing)
