@@ -17,4 +17,5 @@
 * Lindsay - [Assignment 3](https://www.notion.so/lindsayliu/Chapter-2-Forces-8db80fe41dae409c9449becbc59c9e56)
 * Vidhi - [swans](https://docs.google.com/document/d/1sFodcT2CLMLxdaC_3Rf7hpJlBP8xLzkgK1hs9723bUY/)
 * Alex -[arrow](https://yaojiejia.github.io/p3.html)
+* Micah - [Bouncing Lines](https://github.com/lenincompres/ima-noc-2024/wiki/Micah)
 
