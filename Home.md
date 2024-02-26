@@ -5,6 +5,7 @@
 * [IMA Assignment 4](https://github.com/lenincompres/ima-noc-2024/wiki/IMA-Assignment-4)
 
 ## Office Hours
+* Lenin Compres: Mondays and Fridays [Book Here](https://calendar.app.google/K93fZrLe4qPpUBPA6)
 * Ruby Zhang (Graduate Assistant): Thursday and Friday 1pm - 3pm [Book Here](https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ14HfbAFufXR6ZiMtGNosGO7jYDPdiJ5j92AQhRyGP_JvrYjZFVL4DgOFkgFJ5eTimVj_KhWHAw)
 
 
