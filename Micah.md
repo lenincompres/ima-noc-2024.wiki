@@ -1,0 +1,9 @@
+# Assignment 3:
+Bouncing Lines:
+https://editor.p5js.org/mlp9927/sketches/mQGDy-pO6
+I added a simulation of gravity and wind to my existing random line walker/oscillator. I had trouble sustainably integrating gravity, the bouncing of the lines has a short yet active runtime, after which they seem to fizzle out in the bottom right corner where they remain, pushed down gravity and to the right by wind. This project would be more visually interesting if I figured out how to sustain the effects long enough to fill the entire screen with different line hatches. I think the Oscillator is cool, however, I'm interested in what more I can do with sound in p5. The oscillator doesn't work well with the edges functions, and some of the other constraints I integrated because the values it receives from them don't comply with the AudioParam. This non-conformity, when it runs, can sound pretty interesting though. 
+
+# Assignment 4:
+Twisting Lines:
+https://editor.p5js.org/mlp9927/sketches/zoound8Cs
+I integrated some of the elements of rotation discussed in this chapter to the sketch I have been working with. The rotation gives the effect of many different assemblages of lines curving and then folding in on themselves sequentially, but at seemingly random intervals and in unique patterns. The rotation works well when coupled with the gravity as it sustains the oscillating points at higher values, and at a greater range, so that the oscillator is fed a greater variety of values making for a more interesting song, while the visual display is similarly spread out. I think it would be interesting to incorporate interactive elements into this sketch, maybe the user could influence where and how things rotate by mouse position or keypresses. 
