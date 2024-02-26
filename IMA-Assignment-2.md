@@ -13,3 +13,4 @@
 * Sejal - [Assignment 2](https://docs.google.com/document/d/16GNxWJPi1rPdS4EtP4fZrk9xP1xbGTcp5kf0hefkdtc/edit?usp=sharing)
 * Lindsay - [Assignment 2](https://www.notion.so/lindsayliu/Chapter-1-Vectors-27977050895c45fbbcb24ddf13da7bc1?pvs=4)
 * Sasha - [Sasha Bonds Assignment #2](https://editor.p5js.org/contactsashabonds/sketches/D3SykJhy4)
+* Widhi - [Sasha Bonds Assignment #2](https://docs.google.com/document/d/1jYSaM4qxIa4RYA79AA32tW2VCAqQMME0th6r6yEEogo)
