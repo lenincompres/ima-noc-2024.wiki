@@ -13,7 +13,7 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Ella Tang - [Particle System - Catching Animal Game](https://tremendous-brake-2f8.notion.site/Ella-Tang-Assignment-5-815df40b6d6b4938ba9594f483044b59)
 * Leah Yu - [Neon Light](https://incongruous-glider-de0.notion.site/Module-04-Assignment-5-d0d540ed08f640d5aa2d23d5b8632bb0?pvs=4)
 * Haley - [Bouncing particles](https://extreme-paneer-390.notion.site/Module-04-Assignment-5-cb649e07e5d64a438ad90138e194ceeb?pvs=4)
-* Anya - [Comets?](https://zhuanya.notion.site/particle-systems-a93e7d65aa93426ea456ffb5a99149e2?pvs=4)
+* Anya - [Big Bang // Comets](https://zhuanya.notion.site/particle-systems-a93e7d65aa93426ea456ffb5a99149e2?pvs=4)
 * Angela - [Fireworks](https://docs.google.com/document/d/1aO5uHIMmLFeCadOYIzAKOA3FCYsq73jnMOc3R0B1d5k/edit?usp=sharing)
 * Kyle - [Burst](https://kylero.notion.site/05-Particle-7d6d0daab0f14feaab359597a8982ad0?pvs=4)
 * Sejal - [Feed Fish](https://docs.google.com/document/d/1vrYdgbWFTOAMHVt4UzmtqQ5O2J-BqFwQoRSm-774fWQ/edit?usp=sharing)
