@@ -16,3 +16,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Anya - [Comets?](https://zhuanya.notion.site/particle-systems-a93e7d65aa93426ea456ffb5a99149e2?pvs=4)
 * Angela - [Fireworks](https://docs.google.com/document/d/1aO5uHIMmLFeCadOYIzAKOA3FCYsq73jnMOc3R0B1d5k/edit?usp=sharing)
 * Kyle - [Burst](https://kylero.notion.site/05-Particle-7d6d0daab0f14feaab359597a8982ad0?pvs=4)
+* Sejal - [Feed Fish](https://docs.google.com/document/d/1vrYdgbWFTOAMHVt4UzmtqQ5O2J-BqFwQoRSm-774fWQ/edit?usp=sharing)
