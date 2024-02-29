@@ -15,3 +15,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Haley - [Bouncing particles](https://extreme-paneer-390.notion.site/Module-04-Assignment-5-cb649e07e5d64a438ad90138e194ceeb?pvs=4)
 * Anya - [Comets?](https://zhuanya.notion.site/particle-systems-a93e7d65aa93426ea456ffb5a99149e2?pvs=4)
 * Angela - [Fireworks](https://docs.google.com/document/d/1aO5uHIMmLFeCadOYIzAKOA3FCYsq73jnMOc3R0B1d5k/edit?usp=sharing)
+* Kyle - [Burst](https://kylero.notion.site/05-Particle-7d6d0daab0f14feaab359597a8982ad0?pvs=4)
