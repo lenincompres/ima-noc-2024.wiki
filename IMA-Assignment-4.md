@@ -25,3 +25,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Sasha - [LINK](https://editor.p5js.org/)
 * Alex - [Slingshot](https://yaojiejia.github.io/p4.html)
 * Micah - [Twisting Lines](https://github.com/lenincompres/ima-noc-2024/wiki/Micah)
+* Lindsay - [Flowers!](https://lindsayliu.notion.site/Chapter-3-Oscillator-fe4f8cdf73a145d4965e457a92788e57?pvs=4)
