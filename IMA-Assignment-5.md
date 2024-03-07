@@ -20,3 +20,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Alex - [Splasher](https://yaojiejia.github.io/p5.html)
 * Noelle - [Comet](https://docs.google.com/document/d/e/2PACX-1vS_EL80t7fhqwqROeXDLRGvRdG9OcQjb9YtJwQeS0qRVoJe_1IwIXByk7nLeZKiVu-k6okdI-alWgKD/pub)
 * Lindsay - [Witch](https://lindsayliu.notion.site/Chapter-4-8bd6491d0a5d49679ca8ee906e8f72fa?pvs=4)
+* Vidhi - [Fire Place](https://docs.google.com/document/d/1TWoa4cN0LrvDonP3Auyb08SoWuxELBppL0IW2RAfwLc/edit)
