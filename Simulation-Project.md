@@ -4,7 +4,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 
 * Name - [Project Title](project url)
 * Leah/Jiaxin Yu - [Give me Liberty or give me Death](https://incongruous-glider-de0.notion.site/Module-05-Assignment-6-d0d540ed08f640d5aa2d23d5b8632bb0?pvs=4)
-* Aaron Kim
+* Aaron Kim -https://docs.google.com/document/d/1rFr2Bd8jQ3bqOln6uXVFxg6pJyEZQGXaCXA8Fyz58Zc/edit
 * Noelle Darts/Sasha Bonds [PHILIPE](https://docs.google.com/presentation/d/1R-l3W14lJPgiW3jnyZxOy2gfBlP7qAJYvYplqe96XTA/edit?usp=sharing)
 * Micah Parnass
 * Lindsay Liu - [Are You a Flower](https://lindsay-liu.squarespace.com/ima/are-you-a-flower)
