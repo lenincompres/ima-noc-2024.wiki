@@ -7,8 +7,9 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Aaron Kim
 * Noelle Darts/Sasha Bonds
 * Micah Parnass
-* Lindsay Liu - [Are You a Flower](https://editor.p5js.org/lindsayl/sketches/8N3iLrQ9s)
+* Lindsay Liu - [Are You a Flower](https://lindsay-liu.squarespace.com/ima/are-you-a-flower)
 * Sejal Bandil
+* Vidhi Chellani
 * Anya Zhukova - [coral reefs](https://zhuanya.notion.site/coral-reefs-bb3d3f32bbc84f928e73c1ee045bac5d?pvs=4)
 * Ruihao Feng
 * Kyle Ro - [Predator and Prey](https://kylero.notion.site/Simulation-Project-7632daf5fa3a437f97bf8c3f16ab4c26?pvs=4)
@@ -16,6 +17,5 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * [Ella Tang - Till Success](https://tremendous-brake-2f8.notion.site/Simulation-Project-71103738d48c4c2490c780a9f65b62fe)
 * Alex Jia
 * Noah Lee
-* Vidhi Chellani
 * [Angela Cha - Fireworks](https://docs.google.com/document/d/1i7CGsn9e_6f5mrm9m5iUj2u7oV1Bni9-FTf3fgCqh1k/edit?usp=sharing)
 
