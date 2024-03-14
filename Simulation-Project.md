@@ -15,7 +15,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Kyle Ro - [Predator and Prey](https://kylero.notion.site/Simulation-Project-7632daf5fa3a437f97bf8c3f16ab4c26?pvs=4)
 * Haley Muramatsu - [Magnetic Waveforms](https://extreme-paneer-390.notion.site/Module-05-Simulation-Project-35b0dea8b6b7481aa7301b3baff3e905?pvs=4)
 * [Ella Tang - Till Success](https://tremendous-brake-2f8.notion.site/Simulation-Project-71103738d48c4c2490c780a9f65b62fe)
-* Alex Jia
+* Alex Jia - [Fruits Ninja](https://www.canva.com/design/DAF_bFI1Y50/LaT4OFmYMo6MShO1gtDLMA/edit?utm_content=DAF_bFI1Y50&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 * Noah Lee
 * [Angela Cha - Fireworks](https://docs.google.com/document/d/1i7CGsn9e_6f5mrm9m5iUj2u7oV1Bni9-FTf3fgCqh1k/edit?usp=sharing)
 
