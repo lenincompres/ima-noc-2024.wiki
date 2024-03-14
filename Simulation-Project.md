@@ -12,7 +12,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Ruihao Feng
 * Kyle Ro
 * Haley Muramatsu
-* Ella Tang
+* [Ella Tang - Till Success](https://tremendous-brake-2f8.notion.site/Simulation-Project-71103738d48c4c2490c780a9f65b62fe)
 * Sejal Bandil
 * Alex Jia
 * Noah Lee
