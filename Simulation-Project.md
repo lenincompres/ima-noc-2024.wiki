@@ -10,7 +10,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Anya Zhukova
 * Lindsay Liu
 * Ruihao Feng
-* Kyle Ro
+* Kyle Ro - [Predator and Prey](https://kylero.notion.site/Simulation-Project-7632daf5fa3a437f97bf8c3f16ab4c26?pvs=4)
 * Haley Muramatsu
 * [Ella Tang - Till Success](https://tremendous-brake-2f8.notion.site/Simulation-Project-71103738d48c4c2490c780a9f65b62fe)
 * Sejal Bandil
