@@ -15,7 +15,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Haley Muramatsu - [Magnetic Waveforms](https://extreme-paneer-390.notion.site/Module-05-Simulation-Project-35b0dea8b6b7481aa7301b3baff3e905?pvs=4)
 * [Ella Tang - Till Success](https://tremendous-brake-2f8.notion.site/Simulation-Project-71103738d48c4c2490c780a9f65b62fe)
 * Alex Jia - [Fruits Ninja](https://www.canva.com/design/DAF_bFI1Y50/LaT4OFmYMo6MShO1gtDLMA/edit?utm_content=DAF_bFI1Y50&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-* Vidhi Chellani
+* Vidhi Chellani - [Audio Visualizer](https://docs.google.com/document/d/1_Hu5MzmaRdP1E9GjdkaLW-UHolOE-khrF46c_yMOeH8/edit?usp=sharing)
 * Noah Lee
 * [Angela Cha - Fireworks](https://docs.google.com/document/d/1i7CGsn9e_6f5mrm9m5iUj2u7oV1Bni9-FTf3fgCqh1k/edit?usp=sharing)
 
