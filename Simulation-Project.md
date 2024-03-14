@@ -7,9 +7,9 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Aaron Kim
 * Noelle Darts/Sasha Bonds
 * Micah Parnass
-* Anya Zhukova - [coral reefs](https://zhuanya.notion.site/coral-reefs-bb3d3f32bbc84f928e73c1ee045bac5d?pvs=4)
-* Lindsay Liu
+* Lindsay Liu - [Are You a Flower](https://editor.p5js.org/lindsayl/sketches/8N3iLrQ9s)
 * Sejal Bandil
+* Anya Zhukova - [coral reefs](https://zhuanya.notion.site/coral-reefs-bb3d3f32bbc84f928e73c1ee045bac5d?pvs=4)
 * Ruihao Feng
 * Kyle Ro - [Predator and Prey](https://kylero.notion.site/Simulation-Project-7632daf5fa3a437f97bf8c3f16ab4c26?pvs=4)
 * Haley Muramatsu
