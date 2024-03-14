@@ -13,7 +13,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Anya Zhukova - [coral reefs](https://zhuanya.notion.site/coral-reefs-bb3d3f32bbc84f928e73c1ee045bac5d?pvs=4)
 * Ruihao Feng
 * Kyle Ro - [Predator and Prey](https://kylero.notion.site/Simulation-Project-7632daf5fa3a437f97bf8c3f16ab4c26?pvs=4)
-* Haley Muramatsu - [Magnetic Waveforms] (https://extreme-paneer-390.notion.site/Module-05-Simulation-Project-35b0dea8b6b7481aa7301b3baff3e905?pvs=4)
+* Haley Muramatsu - [Magnetic Waveforms](https://extreme-paneer-390.notion.site/Module-05-Simulation-Project-35b0dea8b6b7481aa7301b3baff3e905?pvs=4)
 * [Ella Tang - Till Success](https://tremendous-brake-2f8.notion.site/Simulation-Project-71103738d48c4c2490c780a9f65b62fe)
 * Alex Jia
 * Noah Lee
