@@ -8,7 +8,7 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Noelle Darts/Sasha Bonds
 * Micah Parnass
 * Lindsay Liu - [Are You a Flower](https://lindsay-liu.squarespace.com/ima/are-you-a-flower)
-* Sejal Bandil
+* Sejal Bandil - [Feed the Fish Visualzation] (https://docs.google.com/document/d/1H1qiT61t2JVdH-jsu_2XGYPg0cZ7SUC9OUeo-CttufY/edit?usp=sharing)
 * Vidhi Chellani
 * Anya Zhukova - [coral reefs](https://zhuanya.notion.site/coral-reefs-bb3d3f32bbc84f928e73c1ee045bac5d?pvs=4)
 * Ruihao Feng
