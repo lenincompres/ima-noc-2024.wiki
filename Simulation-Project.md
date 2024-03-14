@@ -16,5 +16,6 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Sejal Bandil
 * Alex Jia
 * Noah Lee
+* Vidhi Chellani
 * [Angela Cha - Fireworks](https://docs.google.com/document/d/1i7CGsn9e_6f5mrm9m5iUj2u7oV1Bni9-FTf3fgCqh1k/edit?usp=sharing)
 
