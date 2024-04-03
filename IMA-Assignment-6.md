@@ -11,4 +11,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 
 * Leah Yu - [Blue boxes](https://incongruous-glider-de0.notion.site/Module-06-Assignment-7-d0d540ed08f640d5aa2d23d5b8632bb0?pvs=4)
 * Noelle Darts -- [Sugar](https://docs.google.com/document/d/12Oh7PlKTrHHEdeAWyd93udVL6LActWj91anuhbzpyh0/edit?usp=sharing)
+* Haley - [Shapes](https://extreme-paneer-390.notion.site/Module-07-Assignment-6-c1287f3608f04dab9f4dbe9c6a78a620?pvs=4)
 * Your Name - [Assignment Title](url)
