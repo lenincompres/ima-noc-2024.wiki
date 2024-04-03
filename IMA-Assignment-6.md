@@ -13,4 +13,5 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Noelle Darts -- [Sugar](https://docs.google.com/document/d/12Oh7PlKTrHHEdeAWyd93udVL6LActWj91anuhbzpyh0/edit?usp=sharing)
 * Haley - [Shapes](https://extreme-paneer-390.notion.site/Module-07-Assignment-6-c1287f3608f04dab9f4dbe9c6a78a620?pvs=4)
 * Aaron- [Gravity's Playground](https://immense-beaufort-4c8.notion.site/IMA-Assignment-6-f60697386faa4b5e84a8eaa089915a23?pvs=4)
+* Ella Tang - [Flow](https://tremendous-brake-2f8.notion.site/Assignment-6-Fractals-e0a9fb5a0db2410287723e4f2fd7600f)
 * Your Name - [Assignment Title](url)
