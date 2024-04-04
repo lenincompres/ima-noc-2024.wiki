@@ -18,4 +18,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Sejal - [Waves](https://docs.google.com/document/d/1_XuVWplCdx30s7v068vSX0lhxoiewBFKiZvWuWR88_M/edit?usp=sharing)
 * Ruihao - [Click GoL](https://docs.google.com/document/d/13_YN_fExLHPIRVY75nxcOSCg2INiTCkjW_LR2VGDQjg/edit?usp=sharing)
 * Angela - [snowflake](https://docs.google.com/document/d/1nVQZ4qeuTm3jYPmJUnm74ox0Org7Rj5TmgEhgkvZBhs/edit?usp=sharing)
-
+* Alex - [Splasher](https://yaojiejia.github.io/p6.html)
