@@ -19,5 +19,3 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Ruihao - [Click GoL](https://docs.google.com/document/d/13_YN_fExLHPIRVY75nxcOSCg2INiTCkjW_LR2VGDQjg/edit?usp=sharing)
 * Angela - [snowflake](https://docs.google.com/document/d/1nVQZ4qeuTm3jYPmJUnm74ox0Org7Rj5TmgEhgkvZBhs/edit?usp=sharing)
 
-* Your Name - [Assignment Title](url)
-
