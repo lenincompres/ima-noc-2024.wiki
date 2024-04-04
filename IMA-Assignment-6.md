@@ -21,3 +21,4 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Aaron- [Gravity's Playground](https://immense-beaufort-4c8.notion.site/IMA-Assignment-6-f60697386faa4b5e84a8eaa089915a23?pvs=4)
 * Micah- [Tree with sound] (https://editor.p5js.org/mlp9927/sketches/cy3NvOI28)
 * Lindsay(it lowkey doesn't work ):) - [Lenin](https://editor.p5js.org/lindsayl/sketches/MqR10ysIN)
+* Anya - [Cells](https://zhuanya.notion.site/week-7-cellular-automata-fractals-5ff91471822a4f9382cb89a0c39018b9?pvs=4)
