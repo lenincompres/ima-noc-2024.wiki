@@ -16,7 +16,7 @@ _(Please note this page is publicly viewable. You are welcome to post under a ps
 * Ella Tang - [Flow](https://tremendous-brake-2f8.notion.site/Assignment-6-Fractals-e0a9fb5a0db2410287723e4f2fd7600f)
 * Kyle - [Image deconstruct](https://kylero.notion.site/06-Fractal-605c7b7fe46944648660132a5a3ac759?pvs=4)
 * Sejal - [Waves](https://docs.google.com/document/d/1_XuVWplCdx30s7v068vSX0lhxoiewBFKiZvWuWR88_M/edit?usp=sharing)
-
+* Ruihao - [Click GoL](https://docs.google.com/document/d/13_YN_fExLHPIRVY75nxcOSCg2INiTCkjW_LR2VGDQjg/edit?usp=sharing)
 
 * Your Name - [Assignment Title](url)
 
