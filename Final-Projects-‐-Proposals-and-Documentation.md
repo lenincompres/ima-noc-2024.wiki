@@ -4,7 +4,7 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 
 * Name - [project title](link)
 
+* Angela Cha and Lindsay Liu - [Flower Click](https://docs.google.com/presentation/d/1K1MlARIJLcDYSGcN3eZG1BZbGR83X4qr7PBnfjIHkg0/edit?usp=sharing)
 * Aaron Kim - [Orbital Tunes](link)
 * Kyle Ro - [Botanical Sitting](https://kylero.notion.site/Botanical-Sitting-23c73e01cfb34044af32093515501008?pvs=74)
 * Alex Jia - [Draw it](https://docs.google.com/presentation/d/1V1yjpTvn22KEAc7xXgGcZUvhxjnaXgbzlsNwUlEI8SY/edit?usp=sharing)
-* Angela Cha and Lindsay Liu - [Flower Click](https://docs.google.com/presentation/d/1K1MlARIJLcDYSGcN3eZG1BZbGR83X4qr7PBnfjIHkg0/edit?usp=sharing)
