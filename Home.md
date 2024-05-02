@@ -3,6 +3,7 @@
 * [IMA Assignment 2](https://github.com/lenincompres/ima-noc-2024/wiki/IMA-Assignment-2)
 * [IMA Assignment 3](https://github.com/lenincompres/ima-noc-2024/wiki/IMA-Assignment-3)
 * [IMA Assignment 4](https://github.com/lenincompres/ima-noc-2024/wiki/IMA-Assignment-4)
+* [IMA Simulation Project](https://github.com/lenincompres/ima-noc-2024/wiki/Simulation-Project)
 * [IMA Assignment 5](https://github.com/lenincompres/ima-noc-2024/wiki/IMA-Assignment-5)
 * [IMA Assignment 6](https://github.com/lenincompres/ima-noc-2024/wiki/IMA-Assignment-6)
 
