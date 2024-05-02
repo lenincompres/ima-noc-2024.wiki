@@ -3,3 +3,5 @@ Here are the [Final Project proposal guidelines](https://github.com/nature-of-co
 Final project presentations are Thursday, May 4th, during regular class time. Presentations will be approximately 7 minutes each, plan to show your project in 4-5 minutes leaving a short time for questions, comments, and transition. [Documentation Guidelines](https://github.com/nature-of-code/noc-syllabus-s24/tree/main/projects/final#final-project-presentations-may-2) are on the final project README
 
 * Name - [project title](link)
+
+* Aaron Kim - [Orbital Tunes](link)
