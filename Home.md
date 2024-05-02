@@ -6,6 +6,7 @@
 * [IMA Simulation Project](https://github.com/lenincompres/ima-noc-2024/wiki/Simulation-Project)
 * [IMA Assignment 5](https://github.com/lenincompres/ima-noc-2024/wiki/IMA-Assignment-5)
 * [IMA Assignment 6](https://github.com/lenincompres/ima-noc-2024/wiki/IMA-Assignment-6)
+* [IMA Final Projects](https://github.com/lenincompres/ima-noc-2024/wiki/Final-Projects-%E2%80%90-Proposals-and-Documentation)
 
 ## Office Hours
 * Lenin Compres: Mondays and Fridays [Book Here](https://calendar.app.google/K93fZrLe4qPpUBPA6)
