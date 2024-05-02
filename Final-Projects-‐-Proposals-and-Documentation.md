@@ -8,4 +8,4 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * Aaron Kim - [Orbital Tunes](https://immense-beaufort-4c8.notion.site/Nature-of-Code-Final-Project-Documentation-Presentation-c3aa1215f1d74058a3eaeb5bdf05dfdb?pvs=4)
 * Kyle Ro - [Botanical Sitting](https://kylero.notion.site/Botanical-Sitting-23c73e01cfb34044af32093515501008?pvs=74)
 * Alex Jia - [Draw it](https://docs.google.com/presentation/d/1V1yjpTvn22KEAc7xXgGcZUvhxjnaXgbzlsNwUlEI8SY/edit?usp=sharing)
-* Anya - [Pixel creatures](https://zhuanya.notion.site/final-project-documentation-1d5e19f31b754ac8950827f3a6bf7397?pvs=4)
+* Anya - [Pixel creatures / SPLASHES](https://zhuanya.notion.site/final-project-documentation-1d5e19f31b754ac8950827f3a6bf7397?pvs=4)
