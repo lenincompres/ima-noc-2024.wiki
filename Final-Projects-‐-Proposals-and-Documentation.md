@@ -4,5 +4,5 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 
 * Name - [project title](link)
 
-* Aaron Kim - [Orbital Tunes](link
+* Aaron Kim - [Orbital Tunes](link)
 * Kyle Ro - [Botanical Sitting](https://kylero.notion.site/Botanical-Sitting-23c73e01cfb34044af32093515501008?pvs=74)
