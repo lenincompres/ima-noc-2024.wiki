@@ -1,0 +1,7 @@
+This project leverages the p5.js library to create an interactive visual and auditory simulation that mimics natural rhythmic patterns using computational principles from the "Nature of Code." The visual component consists of animated geometric shapes that simulate oscillatory and periodic movements through the use of trigonometric functions, `sin` and `cos`. These functions are instrumental in generating natural-looking, smooth motions reminiscent of phenomena such as the bobbing of waves or the swaying of branches.
+
+The visual simulation uses `sin` and `cos` to modulate the positions and movements of shapes across the canvas, creating an effect of dancing or pulsating objects which change colors dynamically with each frame. This not only adds a layer of complexity and visual interest but also reflects the unpredictable variability found in natural systems. The use of randomness in color and movement mimics the inherent unpredictability of natural environments.
+
+On the auditory side, the project incorporates interactive sound playback, allowing users to control music through mouse clicks, simulating the impact of environmental interactions on a natural system. This combination of visual and auditory elements aims to provide an immersive experience that showcases the potential of computational methods to model and interpret the intricate behaviors of natural systems.
+
+[LINK](https://app.pitch.com/app/presentation/0fea227e-a5db-4a7d-82c7-6ddd8f9ed382/37cf75bb-9026-40c7-8be0-bad71ed133c3/d3b458d1-14ac-47e5-ab87-af811afe0525)
