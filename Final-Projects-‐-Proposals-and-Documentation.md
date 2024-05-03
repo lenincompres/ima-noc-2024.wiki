@@ -13,3 +13,4 @@ Final project presentations are Thursday, May 4th, during regular class time. Pr
 * Haley - [SynoScape](https://www.notion.so/Final-Project-06d13aee431348f28b18483cb3d5af98?pvs=4)
 * Noelle - [Sugar, sugar?](https://docs.google.com/presentation/d/1dQ_rUv0QEw31zdg5S1DbY3sROqlW-VbdFtOLjfkihRc/edit?usp=sharing)
 * Leah Yu - [Gardener](https://incongruous-glider-de0.notion.site/Nature-of-Code-Final-d0d540ed08f640d5aa2d23d5b8632bb0?pvs=4)
+* Sejal Bandil - [Aqua Dreamscape](https://docs.google.com/document/d/1hDkFQPPB6GiNiy6lSyXofiG_wRG_UQsNy8jjSsbP6ZI/edit?usp=sharing)
